@@ -37,7 +37,7 @@ My one-page personal portfolio. Plain HTML, CSS and a little vanilla JavaScript,
   - Writes clear requirements that developers actually read.
 
 ## Projects
-- MeraTutor | Wanna-be project · Aspiring · To be announced | Still an idea. What it'll be: a home-tutor app that guides kids through homework step by step instead of handing them answers. | Where it is now: an idea and a pile of notes. | Link: none yet (link hidden on page until a real URL exists)
+- MeraTutor | Wanna-be project · Aspiring · To be announced | Still an idea. What it'll be: a home-tutor app that guides kids through homework step by step instead of handing them answers. | The problem: homework help needs a parent with time, patience and algebra. | My hunch: one good hint teaches more than a finished answer. | What I'd test first: a week of paper hints with Atharv, counting how often a hint is enough. | Where it is now: an idea and a pile of notes. | Link: none yet (link hidden on page until a real URL exists)
 
 ## Education
 - BE (Bachelor of Engineering), Information Technology | Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal | 2007 – 2011
