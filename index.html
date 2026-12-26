@@ -145,19 +145,18 @@
 
         <form class="card contact-form" id="contact-form" action="/api/contact" method="post" novalidate>
           <div class="field">
-            <label for="cf-phone">Phone number</label>
-            <input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required
-                   maxlength="25" placeholder="+91 …" aria-describedby="cf-phone-hint cf-phone-error">
-            <p class="field-hint" id="cf-phone-hint">Start with + and your country code, for example +91 for India. No prank calls, please.</p>
-            <p class="field-error" id="cf-phone-error" hidden></p>
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required
+                   maxlength="100" aria-describedby="cf-name-error">
+            <p class="field-error" id="cf-name-error" hidden></p>
           </div>
 
           <div class="field">
-            <label for="cf-linkedin">LinkedIn profile URL</label>
-            <input id="cf-linkedin" name="linkedin" type="url" inputmode="url" autocomplete="url" required
-                   maxlength="200" placeholder="linkedin.com/in/…" aria-describedby="cf-linkedin-hint cf-linkedin-error">
-            <p class="field-hint" id="cf-linkedin-hint">Your profile link, starting with linkedin.com/in/. I promise not to endorse you for "Microsoft Word".</p>
-            <p class="field-error" id="cf-linkedin-error" hidden></p>
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" inputmode="email" autocomplete="email" required
+                   maxlength="254" placeholder="you@example.com" aria-describedby="cf-email-hint cf-email-error">
+            <p class="field-hint" id="cf-email-hint">So I can write back. No newsletters, I promise.</p>
+            <p class="field-error" id="cf-email-error" hidden></p>
           </div>
 
           <div class="field">
@@ -166,6 +165,22 @@
                       aria-describedby="cf-message-count cf-message-error"></textarea>
             <p class="field-hint" id="cf-message-count">Plenty of room. Go wild.</p>
             <p class="field-error" id="cf-message-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-phone">Phone number (optional)</label>
+            <input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+                   maxlength="25" placeholder="+91 …" aria-describedby="cf-phone-hint cf-phone-error">
+            <p class="field-hint" id="cf-phone-hint">Start with + and your country code, for example +91 for India. No prank calls, please.</p>
+            <p class="field-error" id="cf-phone-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-linkedin">LinkedIn profile URL (optional)</label>
+            <input id="cf-linkedin" name="linkedin" type="url" inputmode="url" autocomplete="url"
+                   maxlength="200" placeholder="linkedin.com/in/…" aria-describedby="cf-linkedin-hint cf-linkedin-error">
+            <p class="field-hint" id="cf-linkedin-hint">Your profile link, starting with linkedin.com/in/. I promise not to endorse you for "Microsoft Word".</p>
+            <p class="field-error" id="cf-linkedin-error" hidden></p>
           </div>
 
           <!-- Spam trap: hidden from people, bots tend to fill it in -->

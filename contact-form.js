@@ -10,11 +10,19 @@
   var status = document.getElementById("cf-status");
   var submit = form.querySelector('button[type="submit"]');
   var fields = {
+    name: document.getElementById("cf-name"),
+    email: document.getElementById("cf-email"),
+    message: document.getElementById("cf-message"),
     phone: document.getElementById("cf-phone"),
-    linkedin: document.getElementById("cf-linkedin"),
-    message: document.getElementById("cf-message")
+    linkedin: document.getElementById("cf-linkedin")
   };
-  var checks = { phone: V.checkPhone, linkedin: V.checkLinkedIn, message: V.checkMessage };
+  var checks = {
+    name: V.checkName,
+    email: V.checkEmail,
+    message: V.checkMessage,
+    phone: V.checkPhone,
+    linkedin: V.checkLinkedIn
+  };
 
   function showError(name, text) {
     var input = fields[name];
@@ -57,6 +65,8 @@
     setStatus("", false);
 
     var result = V.checkAll({
+      name: fields.name.value,
+      email: fields.email.value,
       phone: fields.phone.value,
       linkedin: fields.linkedin.value,
       message: fields.message.value
@@ -85,6 +95,8 @@
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
+        name: fields.name.value,
+        email: fields.email.value,
         phone: fields.phone.value,
         linkedin: fields.linkedin.value,
         message: fields.message.value,

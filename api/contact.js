@@ -57,6 +57,8 @@ module.exports = async function handler(req, res) {
         Prefer: "return=minimal"
       },
       body: JSON.stringify({
+        name: result.values.name,
+        email: result.values.email,
         phone: result.values.phone,
         linkedin_url: result.values.linkedin,
         message: result.values.message,
