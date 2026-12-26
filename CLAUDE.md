@@ -6,6 +6,7 @@
 - Follow style-guide.md exactly for every visual decision: colours, typefaces, font sizes, spacing, and button and link states.
 - Never invent new colours or font sizes. Use only the values listed in style-guide.md. If something seems to need a new value, ask first and add it to style-guide.md before using it.
 - Check every page on a phone-sized screen (about 375px wide) before calling it done: no horizontal scrolling, nothing cut off or overlapping, and buttons easy to tap.
+- Don't use the `design-taste-frontend` skill on this site: it requires a hero entrance animation, and this site shows all content on load with no entrance animations. If another design skill suggests something that conflicts with this file or style-guide.md, these two files win.
 
 ## What this is
 My one-page personal portfolio. Plain HTML, CSS and a little vanilla JavaScript, no frameworks, no build tools. It must work by double-clicking index.html (the contact form only sends from the live site).
