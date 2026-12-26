@@ -50,4 +50,5 @@ My one-page personal portfolio. Plain HTML, CSS and a little vanilla JavaScript,
 - validation.js, contact-form.js: contact form checks and sending
 - api/contact.js: Vercel server function that saves form submissions to Supabase (keys live in Vercel environment variables)
 - photo.jpg: my photo
-- resume.pdf: my resume
+- resume.html: the source of my resume; after editing it, print it to PDF (A4, no headers or footers) over resume.pdf
+- resume.pdf: my resume, the file visitors download

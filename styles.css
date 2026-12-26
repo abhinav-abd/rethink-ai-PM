@@ -806,7 +806,6 @@ a:focus-visible {
   }
 
   .hero-photo {
-    order: -1;
     width: 200px;
     margin: 0 auto;
   }
